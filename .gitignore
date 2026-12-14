@@ -1,0 +1,30 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Sensitive information
+.env
+*.pem
+*.key
+
+# Generated security alerts
+alerts.json
+
+# Private security logs
+*.log
+!auth.log
+private_logs/
+
+# Virtual machine files
+*.iso
+*.vmdk
+*.vdi
+*.ova
+*.vmx
+
+# IDE settings
+.vscode/
