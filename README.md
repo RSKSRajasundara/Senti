@@ -152,7 +152,3 @@ This project provided practical experience in:
 - Security automation
 - Software testing
 
-## Author
-
-BIT Undergraduate  
-General Sir John Kotelawala Defence University
